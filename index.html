@@ -1,1 +1,151 @@
-
+<!DOCTYPE html>
+<html lang="fr">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <meta content="Kola Boutique - boutique e-commerce pédagogique avec GitHub, Netlify, Firebase et 
+Stripe." name="description"/>
+  <meta content="#111827" name="theme-color"/>
+  <meta content="Kola BOutique" property="or:title"/>
+  <meta content="Boutique e-commerce pédegogique" property="og:description"/>
+  <meta content="website" property="og:type"/>
+  <title>
+   Kola Boutique
+  </title>
+  <link href="/manifest.webmanifest" rel="manifest"/>
+  <link href="/assets/icon-192,svg" rel="icon"/>
+  <link href="/css/styles.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <a class="skip-link" href="main">
+   Aller au contenu
+  </a>
+  <header class="site-header">
+   <div class="container header-row">
+    <a class="brand" href="/">
+     Kola Boutique
+    </a>
+    <nav aria-label="Navigation principale">
+     <a data-i18n="products" href="#produit">
+      Produits
+     </a>
+     <a data-i18n="account" href="/account.html">
+      Mon compte
+     </a>
+     <a data-i18n="admin" href="/admin.html">
+      Administration
+     </a>
+    </nav>
+    <div class="header-actions">
+     <button class="secondary" id=langBtn" type="button">
+      FR / EN
+     </button>
+     <button class="secondary hidden" data-i18n="install" id="installBtn" type="button">
+      Installer
+     </button>
+     <button aria-controls="cartPanel" id=cartBtn" type="button">
+      <span data-i18n="cart">
+       Panier
+      </span>
+      (
+      <span id="cartCount">
+       0
+      </span>
+      )
+     </button>
+    </div>
+   </div>
+  </header>
+  <div class="offline hidden" data-i18n="offline" id="offlineBanner" role="status">
+  </div>
+  <main id="main">
+   <section class="hero container">
+    <div>
+    <p class="eyebrow">
+     SITE D'APPRENTISSAGE
+    </p>
+    <h1 data-i18n="hero">
+     Une boutique e-commerce complète et sècurisée
+    </h1>
+    <p data-i18n="sub">
+    </p>
+    <a class="button" data-i18n="discover" href="#produits">
+     Voir les produits 
+    </a>
+   </div>
+   <div class="hero-card">
+    <strong>
+     GitHub + Netlify + Firebase + Stripe
+    </strong>
+    <p>
+    Aucun logiciel à instaler sur l'ordinateur du stagiaire.
+    </p>
+   </div>
+  </section>
+  <section class="container section" id="produits">
+   <div class="section-heading">
+    <div>
+     <p class="eyebrow">
+      CATALOGUE FIREBASE
+     </p>
+     <h2 data-i18n="products">
+      Produits
+     </h2>
+    </div>
+    <p class="muted">
+     Prix TTC de démoonstration. Stock pédagogique.
+    </p>
+   </div>
+   <div aria-Live="polite" class="product-grid" id="productGrid">
+   </div>
+  </section>
+  <section class="container section info-grid">
+   <article class="info-card">
+    <h2>
+     Responsive
+    </h2>
+    <p>
+     Adapté au smartphone, à la tabalette et à l'ordinateur 
+    </p>
+   </article>
+   <article class="info-card">
+    <h2>
+     PWA
+    </h2>
+    <p>
+     Installable sur les appareils compatibles et consultation partielle hors ligne.
+    </p>
+   </article>
+   <article class="info-card">
+    <h2
+     Paiement
+    </h2>
+    <p>
+     Stripe Checkout reçcoit les coordonnées bancaire. Le site ne stocke,pas les numèros de carte.
+    </p>
+   </article>
+  </section>
+ </main>
+ <aside aria-hidden="true" aria-label="Panier" class="cart-panel" id="cartPanel">
+  <div class="cart-header">
+   <h2 data-i18n="cart">
+    Panier
+   </h2>
+   <button aria-label="Fermer" class="icon-button" id="closeCartBtn" type="button">
+    x
+   </button>
+  </div>
+  <div id="cartItems">
+  </div>  
+  <div class="cart-total">
+   <span data-i18n="total">
+    Total
+   </span>
+   <strong id="cartTotal">
+    0,00 €
+   </strong>
+  </div>
+  <a class="button full" data-i18n="checkout" id="checkoutBtn" type="button">
+   Se connecter
+  </a>
+  <button> class="
