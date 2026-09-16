@@ -6,18 +6,18 @@
   <meta content="Kola Boutique - boutique e-commerce pédagogique avec GitHub, Netlify, Firebase et 
 Stripe." name="description"/>
   <meta content="#111827" name="theme-color"/>
-  <meta content="Kola BOutique" property="or:title"/>
-  <meta content="Boutique e-commerce pédegogique" property="og:description"/>
+  <meta content="Kola Boutique" property="og:title"/>
+  <meta content="Boutique e-commerce pédagogique" property="og:description"/>
   <meta content="website" property="og:type"/>
   <title>
    Kola Boutique
   </title>
   <link href="/manifest.webmanifest" rel="manifest"/>
-  <link href="/assets/icon-192,svg" rel="icon"/>
+  <link href="/assets/icon-192.svg" rel="icon"/>
   <link href="/css/styles.css" rel="stylesheet"/>
  </head>
  <body>
-  <a class="skip-link" href="main">
+  <a class="skip-link" href="#main">
    Aller au contenu
   </a>
   <header class="site-header">
@@ -37,13 +37,13 @@ Stripe." name="description"/>
      </a>
     </nav>
     <div class="header-actions">
-     <button class="secondary" id=langBtn" type="button">
+     <button class="secondary" id="langBtn" type="button">
       FR / EN
      </button>
      <button class="secondary hidden" data-i18n="install" id="installBtn" type="button">
       Installer
      </button>
-     <button aria-controls="cartPanel" id=cartBtn" type="button">
+     <button aria-controls="cartPanel" id="cartBtn" type="button">
       <span data-i18n="cart">
        Panier
       </span>
@@ -65,7 +65,7 @@ Stripe." name="description"/>
      SITE D'APPRENTISSAGE
     </p>
     <h1 data-i18n="hero">
-     Une boutique e-commerce complète et sècurisée
+     Une boutique e-commerce complète et sécurisée
     </h1>
     <p data-i18n="sub">
     </p>
@@ -78,7 +78,7 @@ Stripe." name="description"/>
      GitHub + Netlify + Firebase + Stripe
     </strong>
     <p>
-    Aucun logiciel à instaler sur l'ordinateur du stagiaire.
+    Aucun logiciel à installer sur l'ordinateur du stagiaire.
     </p>
    </div>
   </section>
@@ -93,10 +93,10 @@ Stripe." name="description"/>
      </h2>
     </div>
     <p class="muted">
-     Prix TTC de démoonstration. Stock pédagogique.
+     Prix TTC de démonstration. Stock pédagogique.
     </p>
    </div>
-   <div aria-Live="polite" class="product-grid" id="productGrid">
+   <div aria-live="polite" class="product-grid" id="productGrid">
    </div>
   </section>
   <section class="container section info-grid">
@@ -105,7 +105,7 @@ Stripe." name="description"/>
      Responsive
     </h2>
     <p>
-     Adapté au smartphone, à la tabalette et à l'ordinateur 
+     Adapté au smartphone, à la tablette et à l'ordinateur 
     </p>
    </article>
    <article class="info-card">
@@ -117,11 +117,11 @@ Stripe." name="description"/>
     </p>
    </article>
    <article class="info-card">
-    <h2
+    <h2>
      Paiement
     </h2>
     <p>
-     Stripe Checkout reçcoit les coordonnées bancaire. Le site ne stocke,pas les numèros de carte.
+     Stripe Checkout reçoit les coordonnées bancaires. Le site ne stocke pas les numéros de carte.
     </p>
    </article>
   </section>
@@ -145,7 +145,59 @@ Stripe." name="description"/>
     0,00 €
    </strong>
   </div>
-  <a class="button full" data-i18n="checkout" id="checkoutBtn" type="button">
+  <a class="button full" data-i18n="login" href="/account.html>
    Se connecter
   </a>
-  <button> class="
+  <button class="button full" data-i18n="checkout" id="checkoutBtn" type="button">
+   Commande avec obligation de paiement
+  </button>
+  <p class="small" id="checkoutMessage" role="status">
+  </p>
+ </aside>
+ <div class="backdrop hidden" id="cartBackdrop"> 
+ </div>
+ <div aria-labelledby="privacyTitle" class="privacy-banner hidden" id="privacyBanner" role="dialog">
+  <h2 data-i18n="privacyTitle" id="privacyTitle">
+   Information de confidentialité
+  </h2>
+  <p data-i18n="privacyText">
+  </p>
+  <button data-i18n="understood" id="privacyOk" type="button">
+   J'ai compris
+  </button>
+ </div>
+ <footer class="site-footer">
+  <div class="container footer-grid">
+   <div>
+    <strong>
+     Kola Boutique
+    </strong>
+    <p class="small">
+     Projet pédagogique de Kolawole AROWOJOBE.
+    </p>
+   </div>
+   <div
+    <a href="/mention-legales.html">
+     Mention légales
+   </a>
+   <a href="/cgv.html">
+    CGV
+   </a>
+   <a href="/confidentialite.html">
+    Confidentialité
+   </a>
+   <a href="/retractation.html">
+    Retractation
+   </a>
+  </div>
+ </div>
+</footer>
+<script scr="/js/app.js" type="module">
+</script>
+</body>
+</html>
+  
+
+ 
+  
+  
