@@ -36,3 +36,32 @@ export default async request => {
         const x = d.data();
         return {
           id: d.id,
+          sessionId: x.sessionId || '',
+          email: x.email || '',
+          status: x.status || 'requete',
+          createdAt: asIso(x.createdAt)
+        };
+      });
+      return json({ orders, withdrawals });
+    }
+    if (request.method === 'POST') {
+      const body = await request.json();
+      if (body.action !== 'set-status') return json({ error: 'Action inconnue.' }, 400);
+      const sessionId = String(body.sessionId || '');
+      const status = String(body.status || '');
+      if (!sessionId.startsWith('cs_')) return json({ error: 'Commande invalide.' }, 400);
+      if (!ALLOWED.includes(status)) return json({ error: 'Statut invalide.' }, 400);
+      const ref = adminDb.collection('orders').doc(sessionId);
+      const snap = await ref.get();
+      if (!snap.exists()) return json({ error: 'Commande introuvable.' }, 404);
+      await ref.update({ status, statusUpdatedAt: new Date() });
+      return json({ ok: true, sessionId, status });
+    }
+    return json({ error: 'Méthode non autorisée.' }, 405);
+  } catch (e) {
+    console.error(e);
+    return json({ error: e.message || 'Erreur serveur.' }, e.status || 500);
+  }
+};
+
+export const config = { path: '/api/admin-orders' };
